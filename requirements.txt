@@ -1,0 +1,2 @@
+# Python dependencies will be added and pinned after compatibility checks.
+# React dependencies belong in the frontend project, not this file.

@@ -1,0 +1,30 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Test, lint, and notebook caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Keep dataset/model folders, but do not commit their contents
+/dataset/*
+!/dataset/.gitkeep
+/models/*
+!/models/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
